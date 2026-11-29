@@ -12,3 +12,5 @@ backend/DATA EXTRACT*.xlsx
 # Local database (quote history, accounts) - never commit
 backend/data/
 .pytest_cache
+# Personal project notes - keep local
+PROJECT_SUMMARY.md
